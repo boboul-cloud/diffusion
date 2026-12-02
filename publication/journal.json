@@ -808,10 +808,23 @@
   "date": "2026-12-01T17:18:20.284Z",
   "slug": "materiel",
   "reseau": "instagram",
-  "statut": "programme",
+  "statut": "publie",
   "legende": "Pour tous ceux qui aiment les outils pratiques : Prêt Matériel 🛠️\n\nGérez prêts, emprunts et locations de matériel. Rappels SMS, alertes de retard, photos, coffre-fort numérique, catalogue PDF et statistiques. Tout dans votre poche !\n\n✅ Gestion du matériel\n✅ Gestion des personnes\n✅ Prêts\n✅ Emprunts\n\nLe lien est dans ma bio 👆\nSur l’App Store, cherchez « Prêt Matériel » 🔎\n\n#Prêt #Emprunt #Astuce #iPhone #Matériel",
   "image": "posts/2026-12-02-materiel-mx4ynm94.jpg",
   "bufferId": "6b0f0168b59e03885bff67ba",
+  "mode": "automatic",
+  "lien": "https://www.instagram.com/p/DgdDQupGyFD/",
+  "publieLe": "2026-12-02T17:17:46.321Z"
+ },
+ {
+  "creneau": "2026-12-03T17:00:00.000Z",
+  "date": "2026-12-02T17:17:35.060Z",
+  "slug": "temps-de-jeu",
+  "reseau": "instagram",
+  "statut": "programme",
+  "legende": "Pour les sportifs, les clubs et les éducateurs : Temps De Jeu ⚽\n\nTemps De Jeu, l'assistant qui fait gagner du temps à ceux qui font jouer.\n\n✅ Gestion de match en temps réel\n✅ Équité du temps de jeu\n✅ Suivi des cartons\n✅ Statistiques complètes\n\nLe lien est dans ma bio 👆\nSur l’App Store, cherchez « Temps De Jeu » 🔎\n\n#Football #Coach #Sport #iPhone #Entraîneur",
+  "image": "posts/2026-12-03-temps-de-jeu-mx6e2i17.jpg",
+  "bufferId": "6b1052baf3809474299f9f73",
   "mode": "automatic"
  }
 ]
