@@ -873,10 +873,23 @@
   "date": "2026-12-06T17:11:07.676Z",
   "slug": "canonball",
   "reseau": "instagram",
-  "statut": "programme",
+  "statut": "publie",
   "legende": "Pour tous ceux qui aiment jouer : BobCanonBall 🎲\n\nUn défi nouveau chaque jour, le même pour tout le monde. Plus dix terrains, un atelier de création et le duel à deux appareils, sans compte ni connexion.\n\n✅ Le défi du jour\n✅ Dix terrains, et un dixième qui ne se raconte pas\n✅ L'atelier\n✅ À deux\n\nLe lien est dans ma bio 👆\nSur l’App Store, cherchez « BobCanonBall » 🔎\n\n#Artillerie #Canon #JeuMobile #iPhone #Tir",
   "image": "posts/2026-12-07-canonball-mxc3llo6.jpg",
   "bufferId": "6b159736584d9bf481de3bcb",
+  "mode": "automatic",
+  "lien": "https://www.instagram.com/p/Dgp7S9Dm2nI/",
+  "publieLe": "2026-12-07T17:13:34.868Z"
+ },
+ {
+  "creneau": "2026-12-08T17:00:00.000Z",
+  "date": "2026-12-07T17:13:30.183Z",
+  "slug": "web-dico",
+  "reseau": "instagram",
+  "statut": "programme",
+  "legende": "Pour tous ceux qui aiment les outils pratiques : Le Dico de nos créations 🛠️\n\nToutes nos applications publiées, de A à Z, dans un cahier d’écolier en 3D (ou dans le ciel). Un toucher, et l’appli s’ouvre.\n\nLe lien est dans ma bio 👆\n\n#Astuce #AppWeb #Pratique",
+  "image": "posts/2026-12-08-web-dico-mxdj4i8x.jpg",
+  "bufferId": "6b16e93eab7aa782acb4cfb3",
   "mode": "automatic"
  }
 ]
