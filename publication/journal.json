@@ -1003,10 +1003,23 @@
   "date": "2026-12-16T17:10:25.089Z",
   "slug": "temps-de-jeu",
   "reseau": "instagram",
-  "statut": "programme",
+  "statut": "publie",
   "legende": "Vous connaissez Temps De Jeu ? ⚽\n\nTemps De Jeu, l'assistant qui fait gagner du temps à ceux qui font jouer.\n\n✅ Gestion de match en temps réel\n✅ Équité du temps de jeu\n✅ Suivi des cartons\n✅ Statistiques complètes\n\nPour la télécharger : lien en bio 👆\nou cherchez « Temps De Jeu » sur l’App Store 🔎\n\n#Football #Coach #Sport #iPhone #Entraîneur",
   "image": "posts/2026-12-17-temps-de-jeu-mxqdz7f1.jpg",
   "bufferId": "6b22c605f082642e832eaf1e",
+  "mode": "automatic",
+  "lien": "https://www.instagram.com/p/DhDrQ6vmyAC/",
+  "publieLe": "2026-12-17T17:11:03.386Z"
+ },
+ {
+  "creneau": "2026-12-18T17:00:00.000Z",
+  "date": "2026-12-17T17:10:58.506Z",
+  "slug": "web-bob1n2",
+  "reseau": "instagram",
+  "statut": "programme",
+  "legende": "⚽ Bob 1N2 : pronostics foot\n\nLe concours de pronostics foot du comptoir : 1, N ou 2 sur chaque match, en points virtuels, jamais d'argent.\n\n✅ Les matchs de la journée et leurs cotes\n✅ Installable et hors ligne, sans compte\n\nGratuit, dans ton navigateur : lien en bio 👆\n\n#PronosticsFoot #Sport #AppWeb #Football",
+  "image": "posts/2026-12-18-web-bob1n2-mxrtfrzi.jpg",
+  "bufferId": "6b2417a65a8ac9a08dc6943c",
   "mode": "automatic"
  }
 ]
